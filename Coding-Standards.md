@@ -13,6 +13,8 @@
 
 	public static int linearSearch(int[] arr, int data) {
 		return getIndexLinearSearch(arr,data); 
+                 // Time Complexity: O(n), 
+                 // Space Complexity: O(1)
 	} 
         private static int getIndexLinearSearch(int[] arr, int data){
                 for (int i = 0; i < arr.length; i++) {
@@ -24,10 +26,44 @@
         }
 ...
 
-// Time Complexity: O(n), 
-// Space Complexity: O(1)
-```
 
+```
+## How to share your code in the existing Code
+- You will give a proper reason why your code is better than above code.
+- You will create a public method and write logic in it.
+- The method name is yourNameMethodName. you can refer below example
+
+```
+	public static void main(String[] args) {
+		int[] arr = { 10, 15, 55, 22, 11, 33 };
+		int data = 22;
+		int index = linearSearch(arr, data);
+		System.out.println(index);
+	}
+
+	public static int linearSearch(int[] arr, int data) {
+		return getIndexLinearSearch(arr,data); 
+                 // Time Complexity: O(n), 
+                 // Space Complexity: O(1)
+	} 
+        private static int getIndexLinearSearch(int[] arr, int data){
+                for (int i = 0; i < arr.length; i++) {
+			if (arr[i] == data) {
+				return i;
+			}
+		}
+		return -1;
+        }
+
+	public static int sandipLinearSearch(int[] arr, int data) {
+		return getIndexLinearSearch(arr,data); 
+                 // Time Complexity: O(log(n)), 
+                 // Space Complexity: O(1)
+	} 
+...
+
+
+```
 ## Indentation
 Please don't mix different indentation style in a program and only use the following scheme:
 
