@@ -46,24 +46,54 @@
                  // Time Complexity: O(n), 
                  // Space Complexity: O(1)
 	} 
-        private static int getIndexLinearSearch(int[] arr, int data){
-                for (int i = 0; i < arr.length; i++) {
-			if (arr[i] == data) {
-				return i;
-			}
-		}
-		return -1;
-        }
-
+        
 	public static int sandipLinearSearch(int[] arr, int data) {
-		return getIndexLinearSearch(arr,data); 
+                 ....
+                 // Your code		 
+                 .....
+
                  // Time Complexity: O(log(n)), 
                  // Space Complexity: O(1)
 	} 
 ...
 
+```
+
+## How to share your code for review
+- You will create a public method and write logic in it.
+- The method name is reviewYourNameMethodName. you can refer below example.
+- You will add problem or error if you faced. It must be added in the comment section and in the first line of the method.
 
 ```
+	public static void main(String[] args) {
+		int[] arr = { 10, 15, 55, 22, 11, 33 };
+		int data = 22;
+		int index = linearSearch(arr, data);
+		System.out.println(index);
+	}
+
+	public static int linearSearch(int[] arr, int data) {
+		return getIndexLinearSearch(arr,data); 
+                 // Time Complexity: O(n), 
+                 // Space Complexity: O(1)
+	} 
+       
+
+	public static int reviewSandipLinearSearch(int[] arr, int data) {
+                 // In case any problem or error you are getting
+		
+                 ....
+                 // Your code		 
+                 .....
+
+                 // Time Complexity: O(n), 
+                 // Space Complexity: O(1)
+	} 
+...
+
+```
+
+
 ## Indentation
 Please don't mix different indentation style in a program and only use the following scheme:
 
