@@ -103,12 +103,12 @@ discriminant = sqrt((b * b) - (4 * a * c));
 ```
 // Bad Idea
 // hard to follow
-if (x && y && myFunctionThatReturnsBool() && caseNumber3 && (15 > 12 || 2 < 3)) { 
+if (x && y && my() && caseNumber3 && (15 > 12 || 2 < 3)) { 
 }
 
 // Good Idea
 // Logical grouping, easier to read
-if (x && y && myFunctionThatReturnsBool() 
+if (x && y && my() 
     && caseNumber3 
     && (15 > 12 || 2 < 3)) { 
 }
