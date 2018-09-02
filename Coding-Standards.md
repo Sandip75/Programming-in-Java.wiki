@@ -1,0 +1,87 @@
+## Indentation
+Please don't mix different indentation style in a program and only use the following scheme:
+
+### 4 Spaces/1 Tab indent
+Every next level of block of code should be indented with _4 spaces_ or _1 tab_ from the previous level. In the following example, *if* block has one level higher indentation than the *for* block. 
+
+_Note_: Pull Requests having codes with bad indentation might be rejected.
+```
+for(int k = 0; k < 10; k++){
+    if(true){
+        // your code goes here
+    }
+}
+```
+
+## Comments
+- Every code should have well written comments and you should use ```//```. Comments with ```/*  */``` are not allowed. 
+- Comments should be added above the line of code not adjacent to it. e.g:
+```
+// calculate sum of even numbers from 0 to 10.
+int sum = 0;
+for(int i = 0; i <= 10; i ++){
+    // check for even numbers and add it to *sum*
+    if(i % 2 == 0){
+        sum += i;
+    }
+}
+```
+
+## Naming Convention
+Variables, constants, class names, function names, etc. should have names according to convention as mentioned below:
+
+- Try to keep the name of variables, constants, etc. as clear as possible.
+- Use **UPPERCASE** letters for constants.
+- Use **UpperCamelCase** convention for class naming.
+- Use **snake_case** convention for variable naming.
+- Use **lowerCamelCase** convention for function names.
+
+```
+// UPPERCASE letters
+const PI = 3.1415
+
+// UpperCamelCase
+class YourClass{
+    // ...
+};
+
+// snake_case
+int name_of_variable;
+
+// lowerCamelCase
+void findMinimum(...){
+    // ...
+}
+```
+
+## Spaces
+- Use spaces whenever needed to make the code look more clear and easily readable.
+- Whenever naming variables, use spaces after commas if declaring multiple variables in same line. e.g:
+```
+// declaring three integers 
+int x, y, z;
+
+```
+- For some lengthy mathematical expressions, always use proper spaces. e.g:
+```
+int discriminant;
+discriminant = sqrt((b * b) - (4 * a * c)); 
+```
+## Keep lines of a reasonable length
+- Don't try to write 2 - 3 lines of code in one line. This decreases readability. 
+- Don't make lines of code too lengthy when using many conditions inside an **if** statement. e.g:
+```
+// Bad Idea
+// hard to follow
+if (x && y && myFunctionThatReturnsBool() && caseNumber3 && (15 > 12 || 2 < 3)) { 
+}
+
+// Good Idea
+// Logical grouping, easier to read
+if (x && y && myFunctionThatReturnsBool() 
+    && caseNumber3 
+    && (15 > 12 || 2 < 3)) { 
+}
+```
+
+Follow [Github-flow](https://help.github.com/articles/github-flow/) Otherwise your pull request will be rejected.
