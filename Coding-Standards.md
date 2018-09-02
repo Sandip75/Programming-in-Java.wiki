@@ -163,21 +163,6 @@ int x, y, z;
 int discriminant;
 discriminant = sqrt((b * b) - (4 * a * c)); 
 ```
-## Keep lines of a reasonable length
-- Don't try to write 2 - 3 lines of code in one line. This decreases readability. 
-- Don't make lines of code too lengthy when using many conditions inside an **if** statement. e.g:
-```
-// Bad Idea
-// hard to follow
-if (x && y && my() && caseNumber3 && (15 > 12 || 2 < 3)) { 
-}
 
-// Good Idea
-// Logical grouping, easier to read
-if (x && y && my() 
-    && caseNumber3 
-    && (15 > 12 || 2 < 3)) { 
-}
-```
 
 Follow [Github-flow](https://help.github.com/articles/github-flow/) Otherwise your pull request will be rejected.
