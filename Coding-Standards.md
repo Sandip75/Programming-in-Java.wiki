@@ -1,3 +1,33 @@
+## How to share your code 
+- The logic of code always is written in method/function and in main method input and output will be shown.
+- Public method will be called from the main method and in case other methods are needed then make them private.
+- The code should be properly indented, with proper spacing, and naming convention should be followed.
+- The code should have proper comments wherever necessary.
+```
+	public static void main(String[] args) {
+		int[] arr = { 10, 15, 55, 22, 11, 33 };
+		int data = 22;
+		int index = linearSearch(arr, data);
+		System.out.println(index);
+	}
+
+	public static int linearSearch(int[] arr, int data) {
+		return getIndexLinearSearch(arr,data); 
+	} 
+        private static int getIndexLinearSearch(int[] arr, int data){
+                for (int i = 0; i < arr.length; i++) {
+			if (arr[i] == data) {
+				return i;
+			}
+		}
+		return -1;
+        }
+...
+
+// Time Complexity: O(n), 
+// Space Complexity: O(1)
+```
+
 ## Indentation
 Please don't mix different indentation style in a program and only use the following scheme:
 
